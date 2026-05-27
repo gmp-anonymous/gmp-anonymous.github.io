@@ -10,7 +10,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;450;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
-  <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -28,7 +27,6 @@
     <a class="toc-link" href="#attention">Causal Attention</a>
     <a class="toc-link" href="#benchmark">Other Benchmarks</a>
     <a class="toc-link" href="#faq">FAQ</a>
-    <a class="toc-link" href="#team">Team</a>
   </div>
 </nav>
 
@@ -788,7 +786,7 @@
 <section id="in-the-wild">
   <span class="section-label">Generalization</span>
   <h2>In-the-Wild Results</h2>
-  <p class="body-text">To stress-test robustness in the wild, we deploy GMP outdoors on <em><a href="#in-trial-place-back-real">Continuous Place Back</a></em>, one of our <a href="#in-trial">in-trial memory tasks</a>. The robot places the cup on the saucer and returns it to within 5&nbsp;cm of where it started. Because the start position is visible <strong>only once, at the beginning of the episode</strong>, and leaves the camera view the moment the cup is lifted, the policy must <span class="highlight">retain the start location in memory</span> for the entire pick-and-place. We show two variants side by side: a clean version on the left, and a perturbation version on the right in which a human flips the cup over by ~90 degrees mid-task, forcing the policy to right the cup and still find its way back. Trials span backgrounds, lighting, surfaces, and cup placements never seen in training, collected and deployed via <em>iPhUMI</em>. All clips play at <strong>1&times; real-time speed</strong>.</p>
+  <p class="body-text">To stress-test robustness in the wild, we deploy GMP outdoors on <em><a href="#in-trial-place-back-real">Continuous Place Back</a></em>, one of our <a href="#in-trial">in-trial memory tasks</a>. The robot places the cup on the saucer and returns it to within 5&nbsp;cm of where it started. Because the start position is visible <strong>only once, at the beginning of the episode</strong>, and leaves the camera view the moment the cup is lifted, the policy must <span class="highlight">retain the start location in memory</span> for the entire pick-and-place. We show two variants side by side: a clean version on the left, and a perturbation version on the right in which a human flips the cup over by ~90 degrees mid-task, forcing the policy to right the cup and still find its way back. Trials span backgrounds, lighting, surfaces, and cup placements never seen in training, collected and deployed via a handheld smartphone-based interface. All clips play at <strong>1&times; real-time speed</strong>.</p>
 
   <!-- Left half of the grid (cols 0-3) = Continuous Place Back outdoors;
        right half (cols 4-7) = Flip and Place Back (T3' in the paper). -->
@@ -925,7 +923,7 @@
     <details class="faq-item">
       <summary>What should I do if I have trouble reproducing the results?</summary>
       <div class="faq-answer">
-        <p>Please read through the <code>README.md</code> in each folder of the codebase carefully. The experiment details in the paper's appendix will also be helpful. If your problem is still not solved, feel free to submit a GitHub issue with a detailed description.</p>
+        <p>Please read through the <code>README.md</code> in each folder of the codebase carefully. The experiment details in the paper's appendix will also be helpful.</p>
       </div>
     </details>
 
